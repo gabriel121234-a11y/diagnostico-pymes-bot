@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: diagnostico-pymes-bot
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        value: "8205885273:AAFm6oRW7Vpyd68vVecXr7mg3GMuzbGcZOI"
+      - key: PORT
+        value: "3000"
+      - key: NODE_ENV
+        value: "production"

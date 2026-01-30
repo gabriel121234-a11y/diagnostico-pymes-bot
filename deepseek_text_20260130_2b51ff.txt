@@ -1,0 +1,73 @@
+=============================================
+🤖 BOT DIAGNÓSTICO PYMES - INSTALACIÓN
+=============================================
+
+✅ TODO INCLUIDO:
+- 6 mensajes automáticos cada 24 horas
+- Botones con links donde corresponde
+- Emojis 👋 en mensajes 2, 3, 4
+- Sistema anti-apagado para Render
+- Base de datos SQLite
+- Web dashboard incluido
+
+🚀 PASO A PASO EN RENDER:
+
+1. CREAR CUENTA EN RENDER
+   - Ve a https://render.com
+   - Regístrate con GitHub (recomendado) o email
+   - Verifica tu email
+
+2. SUBIR ARCHIVOS
+   - En el dashboard, haz clic en "New +"
+   - Selecciona "Web Service"
+   - Sube el archivo ZIP completo
+   - O conecta con GitHub si subiste los archivos allí
+
+3. CONFIGURACIÓN AUTOMÁTICA
+   - Render detectará automáticamente que es Node.js
+   - Nombre: "diagnostico-pymes-bot"
+   - Plan: Free (750 horas/mes, suficiente)
+   - Region: Oregon (EE.UU.) o la más cercana
+
+4. DESPLEGAR
+   - Haz clic en "Create Web Service"
+   - Espera 2-3 minutos mientras se despliega
+   - Verás logs en tiempo real
+
+5. VERIFICAR
+   - Cuando termine, verás "Deploy Successful"
+   - Ve a la URL que te da Render (ej: https://diagnostico-pymes-bot.onrender.com)
+   - Debe mostrar "Bot Diagnóstico PYMES - ACTIVO"
+
+6. PROBAR BOT
+   - Ve a Telegram
+   - Busca @BotFather y asegúrate que tu bot esté activo
+   - Escribe /start a tu bot (@diagnostico_pymes_bot)
+   - Debe responder con el primer mensaje inmediatamente
+
+🔧 COMANDOS DISPONIBLES:
+   /start    - Iniciar secuencia de 6 mensajes
+   /cancelar - Detener secuencia
+   /estado   - Ver progreso (solo admin)
+
+📊 MONITOREO:
+   - https://tu-bot.onrender.com/   → Dashboard
+   - https://tu-bot.onrender.com/stats → Estadísticas
+   - https://tu-bot.onrender.com/health → Verificación
+
+🔄 REINICIOS:
+   - Si necesitas reiniciar, en Render: Dashboard → tu servicio → "Manual Deploy"
+   - Los datos NO se pierden (base de datos persistente)
+
+📞 SOPORTE:
+   - Si hay problemas, revisa los logs en Render
+   - Los logs muestran cada mensaje enviado
+   - El sistema de latidos mantiene el servicio activo
+
+⚠️ IMPORTANTE:
+   - NO modifiques los archivos .env o render.yaml
+   - El bot funcionará 24/7 automáticamente
+   - Cada usuario recibe exactamente 6 mensajes cada 24 horas
+   - Los usuarios pueden cancelar con /cancelar
+
+🎉 ¡LISTO! Tu bot funcionará automáticamente sin intervención.
